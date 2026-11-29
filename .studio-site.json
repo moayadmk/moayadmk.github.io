@@ -1,0 +1,26 @@
+{
+ "schema": "studio.site/1",
+ "games": {
+  "20261120160241-create-a-premium-fully-original-": {
+   "slug": "sugar-spark-saga",
+   "name": "Sugar Spark Saga",
+   "icon": true,
+   "files": {
+    "sugar-spark-saga/index.html": "5a8fcd92f9a15e7e83020ebf9ca9792be30a5cb6348eb16e7ba98e2458713bd5",
+    "sugar-spark-saga/privacy/index.html": "312b1611de51b53824cd7298aa507dee258e600169192e8aa58f2dbe3ac92b22",
+    "sugar-spark-saga/support/index.html": "e2836219ab3b20381157344a3aad8f751c043ad7212690227d26a9b08ac27350",
+    "sugar-spark-saga/assets/icon.png": "dbc51a32ecef23f50c76de9003793ba999964505fe996839ece3d02479534b79"
+   },
+   "privacy": {
+    "factsHash": "a6dc17ff959818c20fbada7f3d92adfa26c15d5874f9ff5df92306310db87cc4",
+    "adsBuilt": true,
+    "updatedAt": "2026-11-29T17:57:52.363Z"
+   },
+   "updatedAt": "2026-11-29T17:57:52.363Z"
+  }
+ },
+ "homepage": {
+  "sha": "23d42f622f085ebd1e95ef4f548c4b7ae69d973911a89e3b6139bb201cc23144"
+ },
+ "gamesList": null
+}
