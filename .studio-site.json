@@ -17,10 +17,27 @@
     "updatedAt": "2026-11-29T17:57:52.363Z"
    },
    "updatedAt": "2026-11-29T17:57:52.363Z"
+  },
+  "20261129192924-create-a-complete-polished-origi": {
+   "slug": "lantern-vale",
+   "name": "Lantern Vale",
+   "icon": true,
+   "files": {
+    "lantern-vale/index.html": "c0aa9ec5ba3edbfa66785e80055c6554b674da49b275362aca7bbaf4e5406b4a",
+    "lantern-vale/privacy/index.html": "74a7542d749f8cee0cb7f51fe8d76ba41a12284af75d94b0e661b466b9838c08",
+    "lantern-vale/support/index.html": "0b4f0af7a03e31d7c86d5dd1b880cc7bbb5aa502f5233c22453d0b33e6b01d3f",
+    "lantern-vale/assets/icon.png": "6abf606dc3a4fe25a5e67ae0727d7c23b38c0de952edec07283d9a549f0ebd52"
+   },
+   "privacy": {
+    "factsHash": "b366aa3c38e4638c624e6761d8d339de81cd524c7c566fa43382518e969b757b",
+    "adsBuilt": true,
+    "updatedAt": "2026-11-30T11:57:20.539Z"
+   },
+   "updatedAt": "2026-11-30T11:57:20.539Z"
   }
  },
  "homepage": {
-  "sha": "23d42f622f085ebd1e95ef4f548c4b7ae69d973911a89e3b6139bb201cc23144"
+  "sha": "0e8e5a3c5823ab5b9ec8fe900fdd8afbcd3eba7c16b94d8b224eabd8bee4dde1"
  },
  "gamesList": null
 }
